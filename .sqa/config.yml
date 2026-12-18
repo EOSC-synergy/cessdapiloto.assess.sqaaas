@@ -15,48 +15,48 @@ sqa_criteria:
     repos:
       github.com/PalomoIFCA/cessdapiloto git:
         commands:
-        - /usr/bin/env sh .sqa/script.lemon_serene_baboon.sh
-        container: qc.acc_clove_flexible_albatross
+        - /usr/bin/env sh .sqa/script.green_enigmatic_viper.sh
+        container: qc.acc_byzantium_affectionate_eagle
   QC.Doc:
     repos:
       github.com/PalomoIFCA/cessdapiloto find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.tan_ambitious_quail.sh
-        container: qc.doc_avocado_reflective_jellyfish
+        - /usr/bin/env sh .sqa/script.marigold_kind_raven.sh
+        container: qc.doc_clementine_mysterious_jellyfish
       github.com/PalomoIFCA/cessdapiloto git:
         commands:
-        - /usr/bin/env sh .sqa/script.claret_diligent_skunk.sh
-        container: qc.doc_forest_smart_otter
+        - /usr/bin/env sh .sqa/script.thistle_gentle_crow.sh
+        container: qc.doc_strawberry_courageous_goat
       github.com/PalomoIFCA/cessdapiloto markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.caramel_sweet_dhole.sh
-        container: qc.doc_gunmetal_proud_unicorn
+        - /usr/bin/env sh .sqa/script.lime_zealous_komodo.sh
+        container: qc.doc_lilac_helpful_crow
   QC.Lic:
     repos:
       github.com/PalomoIFCA/cessdapiloto licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.turmeric_apprehensive_gecko.sh
-        container: qc.lic_sepia_perceptive_weasel
+        - /usr/bin/env sh .sqa/script.gamboge_supportive_seal.sh
+        container: qc.lic_grege_bold_ferret
   QC.Met:
     repos:
       github.com/PalomoIFCA/cessdapiloto cff-converter-python:
         commands:
-        - /usr/bin/env sh .sqa/script.pistachio_meticulous_squid.sh
-        container: qc.met_rose_reflective_flamingo
+        - /usr/bin/env sh .sqa/script.frost_playful_horse.sh
+        container: qc.met_flint_zany_komodo
   QC.Sty:
     repos:
       github.com/PalomoIFCA/cessdapiloto checkstyle:
         commands:
-        - /usr/bin/env sh .sqa/script.tide_vibrant_sphinx.sh
-        container: qc.sty_mustard_spirited_angelfish
+        - /usr/bin/env sh .sqa/script.olive_diplomatic_grizzly.sh
+        container: qc.sty_papaya_innocent_nymph
       github.com/PalomoIFCA/cessdapiloto jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.sienna_motivated_armadillo.sh
-        container: qc.sty_rose_independent_platypus
+        - /usr/bin/env sh .sqa/script.marigold_creative_gecko.sh
+        container: qc.sty_cerise_sarcastic_horse
   QC.Ver:
     repos:
       github.com/PalomoIFCA/cessdapiloto get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.coral_happy_peacock.sh
-        container: qc.ver_dahlia_zealous_ibex
+        - /usr/bin/env sh .sqa/script.cinnamon_brilliant_spren.sh
+        container: qc.ver_avocado_ambitious_ocelot
 timeout: 5400
