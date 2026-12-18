@@ -1,0 +1,62 @@
+config:
+  credentials: []
+  project_repos:
+    github.com/EOSC-synergy/sqaaas-tooling:
+      branch: fix/updatego
+      repo: https://github.com/EOSC-synergy/sqaaas-tooling
+    github.com/PalomoIFCA/cessdapiloto:
+      branch: main
+      repo: https://github.com/PalomoIFCA/cessdapiloto
+environment:
+  JPL_DOCKERFORCEBUILD: enabled
+  JPL_KEEPGOING: enabled
+sqa_criteria:
+  QC.Acc:
+    repos:
+      github.com/PalomoIFCA/cessdapiloto git:
+        commands:
+        - /usr/bin/env sh .sqa/script.prussian_innocent_spren.sh
+        container: qc.acc_rosewater_supportive_manta
+  QC.Doc:
+    repos:
+      github.com/PalomoIFCA/cessdapiloto find_doc_files.py:
+        commands:
+        - /usr/bin/env sh .sqa/script.cinnamon_affectionate_albatross.sh
+        container: qc.doc_royal_bubbly_uakari
+      github.com/PalomoIFCA/cessdapiloto git:
+        commands:
+        - /usr/bin/env sh .sqa/script.grape_tolerant_clownfish.sh
+        container: qc.doc_cosmos_happy_bear
+      github.com/PalomoIFCA/cessdapiloto markdownlint:
+        commands:
+        - /usr/bin/env sh .sqa/script.pineapple_bold_crane.sh
+        container: qc.doc_seafoam_sarcastic_coyote
+  QC.Lic:
+    repos:
+      github.com/PalomoIFCA/cessdapiloto licensee:
+        commands:
+        - /usr/bin/env sh .sqa/script.lime_observant_dragon.sh
+        container: qc.lic_rust_thankful_squid
+  QC.Met:
+    repos:
+      github.com/PalomoIFCA/cessdapiloto cff-converter-python:
+        commands:
+        - /usr/bin/env sh .sqa/script.iris_supportive_flounder.sh
+        container: qc.met_vermilion_loyal_kirin
+  QC.Sty:
+    repos:
+      github.com/PalomoIFCA/cessdapiloto checkstyle:
+        commands:
+        - /usr/bin/env sh .sqa/script.wave_sad_armadillo.sh
+        container: qc.sty_pink_observant_butterfly
+      github.com/PalomoIFCA/cessdapiloto jsonlint:
+        commands:
+        - /usr/bin/env sh .sqa/script.echelon_daring_tarantula.sh
+        container: qc.sty_banana_wise_griffin
+  QC.Ver:
+    repos:
+      github.com/PalomoIFCA/cessdapiloto get_git_tags.py:
+        commands:
+        - /usr/bin/env sh .sqa/script.saffron_dramatic_owl.sh
+        container: qc.ver_glacier_spirited_piranha
+timeout: 5400
